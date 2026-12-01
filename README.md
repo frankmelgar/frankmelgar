@@ -23,9 +23,9 @@ Prototipo de tienda tecnológica con catálogo por categorías y marcas, carrito
 
 | Proyecto | Qué muestra | Estado |
 | --- | --- | --- |
-| [FMdevs Agenda](https://github.com/frankmelgar/fmdevs-agenda) | Clientes, servicios, equipo, horarios, citas y tareas con PHP, PDO y MySQL/MariaDB | Aplicación local con pruebas de reglas |
-| [Crystal Studio](https://github.com/frankmelgar/crystal-studio) | Web de estudio de belleza con catálogo, galería, reservas y panel administrativo | Código de la aplicación con configuración privada excluida |
-| [TicketFlow Starter](https://github.com/frankmelgar/ticketflow-starter) | Dashboard y pantallas de soporte con PHP, HTML, CSS y JavaScript | Prototipo visual con datos ficticios |
+| [FMdevs Agenda](https://github.com/frankmelgar/fmdevs-agenda) | Clientes, servicios, equipo, horarios, citas y tareas con PHP, PDO y MySQL/MariaDB | Aplicación con demo de solo lectura, capturas reales y pruebas |
+| [Crystal Studio](https://github.com/frankmelgar/crystal-studio) | Web de estudio de belleza con catálogo, galería, reservas y panel administrativo | Aplicación de reservas con capturas reales |
+| [TicketFlow](https://github.com/frankmelgar/ticketflow-starter) | Tickets persistentes, comentarios, notas internas, estados y asignación con PHP y MySQL | Backend funcional con acceso por roles y pruebas HTTP/SQL |
 
 ## Tecnologías y enfoque
 
